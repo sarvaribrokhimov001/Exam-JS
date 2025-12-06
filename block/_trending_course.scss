@@ -1,0 +1,29 @@
+.trending__course {
+    width: 1200px;
+    height: 670px;
+    margin: auto;
+
+    &&__title  {
+        font-family: 'Gilroy';
+        font-size: 28px;
+        line-height: 31px;
+        text-align: center;
+        color: #000000;
+    }
+
+    &&__div {
+        display: flex;
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    &&__left__div__img {
+        width: 590px;
+        height: 632px;
+    }
+
+    &&__right__div  {
+        display: flex;
+        flex-wrap: wrap;
+    }
+}

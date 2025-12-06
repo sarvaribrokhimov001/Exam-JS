@@ -1,0 +1,115 @@
+.navbar {
+    width: 1440px;
+    height: 60px;
+    background-color: #fff;
+    border: 2px solid ;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    &&__logo__title {
+        display: flex;
+        gap: 15px;
+    }
+
+    &&__logo {
+        width: 44px;
+        height: 44px;
+    }
+
+    &&__title {
+        font-family: 'Gilroy';
+        font-style: normal;
+        font-weight: 800;
+        font-size: 17.7853px;
+        line-height: 23px;
+        color: #000000;
+        padding: 10px;
+    }
+
+    &&__search {
+        display: flex;
+    }
+
+    &&__search__part {
+        width: 400px;
+        height: 37px;
+        font-size: 16px;
+        padding-left: 10px;
+    }
+
+    &__search__icon {
+        font-size: 21px;
+        padding-top: 7px;
+    }
+
+    &&__buttons {
+        display: flex;
+        gap: 20px;
+    }
+
+    &&__shop__icon {
+        font-size: 21px;
+    }
+
+    &&__login {
+        width: 63px;
+        height: 32px;
+        border: 1px solid rgba(27, 27, 27, 0.9);
+        border-radius: 12px;
+
+        font-family: 'Gilroy';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 12px;
+        line-height: 16px;
+        color: rgba(27, 27, 27, 0.9);
+    }
+
+    &&__login:hover {
+        color: white;
+        background-color: #000000;
+    }
+
+    &&__sign {
+        width: 100px;
+        height: 33px;
+        background: #3DCBB1;
+        border-radius: 12px;
+        border: none;
+
+        font-family: 'Gilroy';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 12px;
+        line-height: 16px;
+        color: #FFFFFF;
+    }
+
+    &&__sign:hover {
+        color: #3DCBB1;
+        background-color: #fff;
+        border: 3px solid #3DCBB1;
+        transition: all 0.7s ease;
+    }
+
+    &&__pages {
+        display: flex;
+        gap: 15px;
+    }
+
+    &&__page {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        border: 1px solid;
+    }
+
+    &&__page:hover {
+        background-color: #3DCBB1;
+    }
+}

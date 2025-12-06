@@ -1,0 +1,62 @@
+.webinar {
+    width: 1200px;
+    height: 330px;
+    margin: 80px auto;
+
+    &&__title {
+        font-family: 'Gilroy';
+        font-size: 24px;
+        line-height: 31px;
+        text-align: center;
+        color: #000000;
+    }
+
+    &&__cards {
+        display: flex;
+        gap: 10px;
+        margin-top: 30px;
+    }
+
+    &&__div {
+        width: 1440px;
+        height: 171px;
+        margin: 50px auto;
+        background-color: #FFEC8A;
+    }
+
+    &&__div__text {
+        font-family: 'Gilroy';
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 26px;
+        color: #000000;
+        text-align: center;
+        padding-top: 40px;
+    }
+
+    &&__div__btn {
+        width: 124px;
+        height: 41px;
+        border: 1px solid #989898;
+        border-radius: 14px;
+        background-color: inherit;
+
+        font-family: 'Gilroy';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 21px;   
+        color: grey;
+        margin: 20px auto;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    &&__div__btn:hover {
+        color: #FFEC8A;
+        background-color: grey;
+        transition: all 0.7 ease;
+    }
+}
