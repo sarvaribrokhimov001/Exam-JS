@@ -23,38 +23,39 @@
             </div> <!-- login__card -->
 
             <div class="login__card__2">
-
                 <div class="login-card__header">
-                <img src="../images/logo.png" class="login-logo" alt="logo">
-                <p class="brand-name"> MyCourse.io </p>
-                <i class="ri-close-line close-btn"></i>
-                </div>
-
+                  <div class="login__logo__title">
+                    <img src="../images/logo.png" class="login-logo" alt="logo">
+                    <p class="brand-name"> MyCourse.io </p>
+                  </div> <!-- login__logo__title -->
+                    <i class="ri-close-line close-btn"></i>
+                </div> <!-- login-card__header -->
                 <p class="login-subtitle"> Join us and get more benefits. We promise to keep your data safely. </p>
 
-    <form>
-        <div class="input-box">
-            <input type="email" placeholder="Email Address">
-            <i class="ri-mail-line"></i>
-        </div>
+        <form>
+          <div class="input-box">
+            <input class="login__input" type="email" placeholder="Email Address">
+            <i class="ri-mail-line login__icon"></i>
+          </div> <!-- input-box -->
 
-        <div class="input-box"> <input type="password" placeholder="Password"> <i class="ri-lock-2-line"></i> </div>
+          <div class="input-box"> 
+            <input class="login__input" type="password" placeholder="Password"> 
+            <i class="ri-lock-2-line login__icon"></i> 
+          </div> <!-- input-box -->
+          <button type="submit" class="login-btn"> Login </button>
+        </form>
 
-        <button type="submit" class="login-btn">Login</button>
-    </form>
-
-    <p class="or-text"> or you can </p>
-    <button class="social-btn fb"> <i class="ri-facebook-fill"></i> Continue with Facebook </button>
-    <button class="social-btn apple"> <i class="ri-apple-fill"></i> Continue with Apple </button>
-    <button class="social-btn google"> <i class="ri-google-fill"></i> Continue with Google </button>
-    <p class="signup-text"> Need an Account? <a href="#"> Sign Up </a> </p>
+      <p class="or-text"> or you can </p>
+      <div class="login__buttons">
+        <button class="social-btn fb"> <i class="ri-facebook-fill"></i> Continue with Facebook </button>
+        <button class="social-btn apple"> <i class="ri-apple-fill"></i> Continue with Apple </button>
+        <button class="social-btn google"> <i class="ri-google-fill"></i> Continue with Google </button>
+      </div> <!-- login__buttons -->
+ 
+      <p class="signup-text"> Need an Account? <a href="#"> Sign Up </a> </p>
     </div> <!-- login__card -->
-
-        </div> <!-- login__cards -->
-    </header>
-
-
-
+  </div> <!-- login__cards -->
+</header>
 
     <script src="../index.js"></script>
 </body>

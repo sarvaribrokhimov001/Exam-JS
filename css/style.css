@@ -15,7 +15,6 @@ li {
     width: 1440px;
     height: 60px;
     background-color: #fff;
-    /* border: 2px solid ; */
     margin: 5px auto;
     display: flex;
     align-items: center;
@@ -201,7 +200,6 @@ li {
     width: 1440px;
     height: auto;
     margin: 100px auto;
-    /* border: 2px solid ; */
 }
 
 .top__course__title {
@@ -560,16 +558,11 @@ li {
 }
 
 
-
-
 @media (max-width: 500px) {
-
-  /* --- GLOBAL --- */
   body {
     overflow-x: hidden;
   }
 
-  /* --- NAVBAR --- */
   .navbar {
     width: 100%;
     height: auto;
@@ -595,7 +588,6 @@ li {
     display: none;
   }
 
-  /* --- INTRO IMAGE --- */
   .intro,
   .intro__img {
     width: 100%;
@@ -627,7 +619,6 @@ li {
     width: 70%;
   }
 
-  /* --- TOP COURSES SECTION --- */
   .top__course {
     width: 100%;
     margin: 50px auto;
@@ -653,7 +644,6 @@ li {
     height: auto;
   }
 
-  /* --- TOP COURSE BLUE BLOCK --- */
   .top__course__container {
     width: 95%;
     height: auto;
@@ -681,7 +671,6 @@ li {
     right: 0;
   }
 
-  /* --- TRENDING COURSES --- */
   .trending__course {
     width: 100%;
     height: auto;
@@ -703,7 +692,6 @@ li {
     justify-content: center;
   }
 
-  /* --- WEBINAR SECTION --- */
   .webinar {
     width: 100%;
     height: auto;
@@ -733,7 +721,6 @@ li {
     margin-bottom: 30px;
   }
 
-  /* --- FOOTER --- */
   .footer {
     width: 100%;
     height: auto;
@@ -778,7 +765,6 @@ li {
     width: 1440px;
     height: 60px;
     margin: 5px auto;
-    /* border: 1px solid ; */
     display: flex;
     justify-content: space-between;
 }
@@ -939,8 +925,8 @@ li {
     margin: 0px auto;
 }
 
-@media (max-width: 500px) {
 
+@media (max-width: 500px) {
   .navbar__2 {
       width: 100%;
       height: auto;
@@ -1114,7 +1100,6 @@ input {
 }
 
 @media (max-width: 500px) {
-
     .profile {
         width: 90%;
         margin: 20px auto;
@@ -1167,12 +1152,13 @@ input {
 
 
 
-                                /*  4th page of project  */
+                        /*  4th page of project  */
 
 .login__cards {
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 30px;
     margin: 80px;
 }
 
@@ -1219,4 +1205,195 @@ input {
 .login__card__2 {
     width: 400px;
     height: 550px;
+}
+
+.login-card__header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.login__logo__title {
+    display: flex;
+    margin: 28px 0px;
+}
+
+.login-logo {
+    width: 34px;
+    height: 34px;
+}
+
+.brand-name {
+    font-family: 'Gilroy';
+    font-style: normal;
+    font-weight: 800;
+    font-size: 14.0628px;
+    line-height: 18px;
+    color: #000000;
+    margin: 10px 5px;
+}
+
+.close-btn {
+    font-size: 20px;
+}
+
+.login-subtitle {
+    width: 352px;
+    height: 48px;
+    font-family: 'Gilroy';
+    font-size: 16px;
+    line-height: 24px;
+    color: rgba(27, 27, 27, 0.6);
+    margin: -20px 0px;
+    margin-bottom: 20px;
+}
+
+.input-box {
+    display: flex;
+}
+
+.login__input {
+    width: 85%;
+}
+
+.login__icon {
+    position: relative;
+    top: 13px;
+    right: 40px;
+}
+
+.login-btn {
+    width: 352px;
+    height: 41px;
+    background: #3DCBB1;
+    border-radius: 14px;
+    font-family: 'Gilroy';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 21px;
+    color: #FFFFFF;
+    margin: 20px 0px;
+    border: none;
+}
+
+.login-btn:hover {
+    background-color: #fff;
+    color: #3DCBB1;
+    border: 6px solid #3DCBB1;
+    transition: all 1s ease;
+}
+
+.login-btn:active {
+    background-color: #000000;
+    color: white;
+    border: 6px solid;
+}
+
+.or-text {
+    font-family: 'Gilroy';
+    font-size: 14px;
+    line-height: 18px;
+    margin: 10px 140px;
+    color: #000000;
+    margin-top: -10px;
+}
+
+.login__buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.social-btn {
+    width: 352px;
+    height: 41px;
+    border-radius: 14px;
+}
+
+.fb {
+    font-weight: bold;
+    background: #4267B2;
+    color: #fff;
+    border: none;
+}
+
+.fb:hover {
+    color: #4267B2;
+    background-color: #fff;
+    border: 6px solid #4267B2;
+    transition: all 1s ease;
+}
+
+.fb:active {
+    color: white;
+    background-color: #000000;
+    border: 1px solid white;
+}
+
+.apple {
+    width: 352px;
+    height: 41px;
+    background: #1B1B1B;
+    border-radius: 14px;
+    font-family: 'Gilroy';
+    font-style: normal;
+    font-weight: 700;   
+    font-size: 16px;
+    line-height: 21px;
+    color: #FFFFFF;
+}
+
+.apple:hover {
+    color: #1B1B1B;
+    background-color: #FFFFFF;
+    transition: all 1s ease;
+}
+
+.apple:active {
+    color: white;
+    background-color: #000000;
+}
+
+.google {
+    width: 352px;
+    height: 41px;
+    border: 1px solid rgba(27, 27, 27, 0.1);
+    border-radius: 14px;
+    background: #FFFFFF;
+    font-family: 'Gilroy';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 21px;
+    color: #1B1B1B;
+}
+
+.google:hover {
+    color: #fff;
+    background-color: #1b1b1b;
+    transition: all 1s ease;
+}
+
+.google:active {
+    color: #1b1b1b;
+    background-color: #fff;
+}
+
+.signup-text {
+    font-family: 'Gilroy';
+    font-size: 14px;
+    line-height: 18px;
+    text-align: center;
+    color: rgba(27, 27, 27, 0.6);
+    margin: 25px 0px;
+}
+
+.signup-text a {
+    font-family: 'Gilroy';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: center;
+    color: #3DCBB1;
 }

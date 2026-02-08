@@ -1,0 +1,247 @@
+.login {
+
+    &__cards {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        margin: 80px;
+    }
+
+    &__card {
+        width: 400px;
+        height: 550px;
+        background-image: url(../images/login.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    &__img__text {
+        display: flex;
+        gap: 10px;
+        position: relative;
+        top: 490px;
+        left: 20px;
+    }
+
+    &__img {
+        width: 40px;
+        height: 40px;
+    }
+
+    &__texts {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__main__text {
+        font-family: 'Gilroy';
+        font-size: 16px;
+        line-height: 21px;
+        color: #FFFFFF;
+    }
+
+    &__text {
+        font-family: 'Gilroy';
+        font-size: 14px;
+        line-height: 18px;
+        color: rgba(249, 249, 249, 0.6);
+    }
+
+    &__card__2 {
+        width: 400px;
+        height: 550px;
+    }
+
+    &-card__header {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    &__logo__title {
+        display: flex;
+        margin: 28px 0px;
+    }
+
+    &-logo {
+        width: 34px;
+        height: 34px;
+    }
+
+    &-subtitle {
+        width: 352px;
+        height: 48px;
+        font-family: 'Gilroy';
+        font-size: 16px;
+        line-height: 24px;
+        color: rgba(27, 27, 27, 0.6);
+        margin: -20px 0px;
+        margin-bottom: 20px;
+    }
+
+    &__input {
+        width: 85%;
+    }
+
+    &__icon {
+        position: relative;
+        top: 13px;
+        right: 40px;
+    }
+
+    &-btn {
+        width: 352px;
+        height: 41px;
+        background: #3DCBB1;
+        border-radius: 14px;
+        font-family: 'Gilroy';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 21px;
+        color: #FFFFFF;
+        margin: 20px 0px;
+        border: none;
+    }
+
+    &-btn:hover {
+        background-color: #fff;
+        color: #3DCBB1;
+        border: 6px solid #3DCBB1;
+        transition: all 1s ease;
+    }
+
+    &-btn:active {
+        background-color: #000000;
+        color: white;
+        border: 6px solid;
+    }
+
+    &__buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+.brand-name {
+    font-family: 'Gilroy';
+    font-style: normal;
+    font-weight: 800;
+    font-size: 14.0628px;
+    line-height: 18px;
+    color: #000000;
+    margin: 10px 5px;
+}
+
+.close-btn {
+    font-size: 20px;
+}
+
+.input-box {
+    display: flex;
+}
+
+.or-text {
+    font-family: 'Gilroy';
+    font-size: 14px;
+    line-height: 18px;
+    margin: 10px 140px;
+    color: #000000;
+    margin-top: -10px;
+}
+
+.social-btn {
+    width: 352px;
+    height: 41px;
+    border-radius: 14px;
+}
+
+.fb {
+    font-weight: bold;
+    background: #4267B2;
+    color: #fff;
+    border: none;
+}
+
+.fb:hover {
+    color: #4267B2;
+    background-color: #fff;
+    border: 6px solid #4267B2;
+    transition: all 1s ease;
+}
+
+.fb:active {
+    color: white;
+    background-color: #000000;
+    border: 1px solid white;
+}
+
+.apple {
+    width: 352px;
+    height: 41px;
+    background: #1B1B1B;
+    border-radius: 14px;
+    font-family: 'Gilroy';
+    font-style: normal;
+    font-weight: 700;   
+    font-size: 16px;
+    line-height: 21px;
+    color: #FFFFFF;
+}
+
+.apple:hover {
+    color: #1B1B1B;
+    background-color: #FFFFFF;
+    transition: all 1s ease;
+}
+
+.apple:active {
+    color: white;
+    background-color: #000000;
+}
+
+.google {
+    width: 352px;
+    height: 41px;
+    border: 1px solid rgba(27, 27, 27, 0.1);
+    border-radius: 14px;
+    background: #FFFFFF;
+    font-family: 'Gilroy';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 21px;
+    color: #1B1B1B;
+}
+
+.google:hover {
+    color: #fff;
+    background-color: #1b1b1b;
+    transition: all 1s ease;
+}
+
+.google:active {
+    color: #1b1b1b;
+    background-color: #fff;
+}
+
+.signup-text {
+    font-family: 'Gilroy';
+    font-size: 14px;
+    line-height: 18px;
+    text-align: center;
+    color: rgba(27, 27, 27, 0.6);
+    margin: 25px 0px;
+}
+
+.signup-text a {
+    font-family: 'Gilroy';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: center;
+    color: #3DCBB1;
+}
